@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+    <link rel="shortcut icon" href="/images/AVATER.png" type="image/x-icon">
+
+    <style>
+
+        html{
+            scroll-behavior: smooth;
+            background-color: antiquewhite;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header{
+            background-color: #333;
+            color: #fff;
+            padding: 1rem 0;
+        }
+
+        header nav ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+        }
+
+        header nav ul li{
+            margin: 0 30px;
+        }
+
+        header nav ul li a{
+            color: #fff;
+            text-decoration: none;
+        }
+
+        section{
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        img{
+            height: 175px;
+            width: 175px;
+            border-radius: 50%;
+            border: 8px solid #ddd;
+        }
+
+        h1, h2{
+            text-align: center;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td{
+            border: 1px solid #ddd;
+            padding: 20px;
+        }
+
+        th{
+            background-color: #eee5e5;
+        }
+
+        td{
+            background-color: #f4f4f4;
+        }
+
+        label, input{
+            display: block;
+            padding: 3px;
+        }
+
+        footer{
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        footer a{
+            color: #8c80c0;
+        }
+
+            </style>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <a href="#service">Projects</a>
+                </li>
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+
+            <!-- Hero Section -->
+
+            <h1>Welcome To My Portfolio</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos ipsum animi accusamus repellendus blanditiis. Debitis rerum aspernatur accusantium consequuntur aperiam. Commodi quia cumque aspernatur, velit ea officiis eveniet natus rerum.</p>
+
+            <div>
+                <img src="/images/formal.jpg"
+                height="200 px" width="200 px" 
+                alt="My Photo">
+            </div>
+        </section>
+
+                    <!-- About Section -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+            
+                <article>
+                    <h3>Full-stack Developer</h3>
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laudantium facilis minima quae minus dicta repudiandae quasi aliquid necessitatibus sint dolorum?
+                    </p>
+                    <blockquote>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ex, commodi! - Mr. Mahid.
+                    </blockquote>
+                </article>
+         
+        </section>
+
+        <!-- Project Section -->
+
+        <section id="service">
+
+            <h2>My Project</h2>
+
+            <table>
+
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Link</th>
+                </tr>
+
+                <tr>
+                    <td>Project - 01</td>
+                    <td>My HTML File</td>
+                    <td><a href="/index.html">View Project</a></td>
+                </tr>
+
+                <tr>
+                    <td>Project - 02</td>
+                    <td>Log in Form</td>
+                    <td><a href="/pages/log-in-form.html">View Project</a></td>
+                </tr>
+
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" name="name" id="name">
+                </div>
+
+                <div>
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email">
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea name="message" id="message" rows="4"></textarea>
+                </div>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+
+    <footer>
+        <p>&copy; 2025 - Mr. Mahid. All rights reserved.</p>
+        <p>Contact With Me On <a href="https://www.facebook.com/thatismahid" target="_blank">Facebook</a> |
+            <a href="https://www.instagram.com/mahid9231/" target="_blank">Instagram</a>
+        </p>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/images/computer.favicon.png" type="image/x-icon">
+    <title>Mahid's_Practice</title>
+</head>
+<body>
+
+    <h1>Welcome To My Website</h1>
+    <a href="./pages/semantic.html"><h2 style="color: rgb(75, 150, 106);">Header/Footer</h2></a>
+    <p>This is my first HTML document. I'm very excited to learn more about Web Development!</p>
+
+    <!-- Header Tag -->
+
+    <div>
+        <h1>That's h1 Header</h1>
+        <h2>That's h2 Header</h2>
+        <h3>That's h3 Header</h3>
+        <h4>That's h4 Header</h4>
+        <h5>That's h5 Header</h5>
+        <h6>That's h6 Header</h6>
+    </div>
+
+    <!-- <a> Anchor Tag -->
+
+        <!-- Internal Linking 1 -->
+
+        <a href="/pages/contact.html"><h3 style="color: rgb(105, 63, 8);">CONTACT</h3></a>
+        <a href="/pages/about.html">About Us</a>
+
+
+        <br>
+        <!-- Internal Linking 2 -->
+
+            <a href="https://www.facebook.com/thatismahid">FACEBOOK</a>
+            <a href="https://www.instagram.com/mahid9231/">INSTAGRAM</a>
+
+        <!-- External Linking -->
+
+            <a href="https://mahidsbd.blogspot.com/" target="_blank">My Website</a>
+
+    <!-- Span tag -->
+
+        <span>This is Span Tag</span>
+        <p>MD. Mahidur <span style="color: red;">RAHMAN</span> Mahid</p>
+
+
+        <!-- Creating List -->
+
+            <!-- Unorderd List -->
+
+                <ul>
+                    <li>Item 1:
+
+                        <!-- Nested List -->
+                         <ol>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                         </ol>
+
+                    </li>
+
+                    <li>Item 2</li>
+                    <li>Item 3</li>
+                </ul>
+
+            <!-- Ordered List -->
+
+                <ol>
+                    <li>Item 1:
+
+                        <!-- Nested List -->
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                         </ul>
+
+                    </li>
+
+                    <li>Item 2</li>
+                    <li>Item 3</li>
+                </ol>
+
+    <!-- Text Formatting Elements -->
+
+                <!-- Task 1: Bold Text -->
+
+                    <p>This is <b>BOLD</b> Text</p>           <!-- Not recommended because eta semantic tag na -->
+                    <p> This is <strong>BOLD</strong> Text</p>      <!-- recommended because SEO helping -->
+
+        
+                <!-- Task 2: Italic Text -->
+
+                    <p>This is <i>Italic</i> Text</p>           <!-- Not recommended because eta semantic tag na -->
+                    <p>This is <em>emphasized italic</em> Text</p>      <!-- recommended because SEO helping -->
+
+
+                <!-- Task 3: Block Elements -->
+
+                    <div style="border: 2px solid brown;">
+                        <h2>Example For Block Elements</h2>
+                        <p>Captured full width in this page.</p>
+                    </div>
+
+                    <!-- Task 4: Inline -->
+
+                    <p>Example Fot <strong style="border: 2px solid red;">Inline</strong> Text Formatting</p>
+
+
+                <!-- Task 5: Combining Inline and Block Elements -->
+
+                    <div>
+                        <h3>My Favourite <span style="background-color: rgb(96, 173, 187);">Quotes</span>:</h3>
+                        <p>As <strong>Prophet Muhammad's</strong> said <em>
+                            "Make things easy for people, not difficult," and "Seek knowledge from the cradle to the grave". </em> 
+                        </p>
+                    </div>
+
+
+                   
+        <!-- Quotes & Code -->
+
+                <!-- Task 1: Block Quotes -->
+
+                    <blockquote>
+                        <p> <li>Earning is not a matter of  age, it's matter of choice and circumstances - <strong>Mr. Mahid
+                        </strong> </li> </p> </blockquote>
+
+                <!-- Task 2: Inline quotes -->
+
+                    <p>- Mr. Mahid said <q>Earning is not a matter of  age, it's matter of choice and circumstances.</q></p>
+
+                <!-- Task 3: Combining Block Quotes & Inline Quotes -->
+
+                    <p>- Mr. Mahid said: <blockquote>Earning is not a matter of  age, it's matter of choice and circumstances.
+                    </blockquote>  </p>
+
+
+
+                <!-- Display code snippets -->
+
+                    <P>To declare a variable is Javascript, use the <code>let</code> keyword.</P>
+
+                    <pre>
+                      body {
+                        font-family: Arial, sans-serif;
+                         } 
+                      let name = "Jhon Doe";              
+                        </pre>
+
+                        
+                        <!-- Practise Exercise -->
+
+                        
+                            <blockquote>
+                                <p>
+                                    As <strong>Jhon Doe</strong> famously stated,
+                                    <q>Good code is it's own best documentation</q>
+                                </p>
+                            </blockquote>
+
+                        <div style="background-color: cyan; padding: 25px;" >
+
+                            <pre>
+                                body {
+                                  font-family: Arial, sans-serif;
+                                   } 
+                                let name = "Jhon Doe";              
+                                  </pre>
+                        </div>
+
+
+
+            <!-- Image Adding -->
+
+                <!-- External Site -->
+
+                <br>
+
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzHXvW-ZNoAP1BQhlWUjCWaDmK7tLg4c5f0SMajafrnGP3cToRlgfRUrwolNtghkAiGyZhOjZM6nNjCIMH3407OcPfzhAedjLme_dOIHJ4VkJfGWpqSYeSIXFPgcK4_lrISm_JkU_Z2C-PBe0kq4iJqkPTwJaD6MCWpPZ3JdqT-ydiTlVIMVWQPO6URZ9/s5472/IMG_0239.jpg"
+                        width="130" height="200" loading="lazy"  alt="My Photo">
+
+
+                <!-- Internal Site / Local Site -->
+
+                        <img src="./images/my_photo.JPG" height="150" width="150" loading="lazy" alt="">
+
+
+                <!-- Practical Example -->
+                <div>
+                    <h2>- Welcome To My Gallery !</h2>
+                        <div>
+                    
+                            <img src="./images/man-photo.png" width="467" height="250" alt="">
+                            <img src="./images/zoker-photo.png" width="467" height="250" alt="">
+                            <img src="./images/shadow-photo.png" width="467" height="250" alt="">
+                            <img src="./images/1Untitled.png" width="467" height="250" alt="">
+                            <img src="./images/loading-photo.png" width="467" height="250" alt="">
+                            <img src="./images/Untitled.png" width="467" height="250" alt="">
+                            <img src="./images/emotion-1.png" width="467" height="250" alt="">
+                            <img src="./images/emotion-2.png" width="467" height="250" alt="">
+
+                        </div>
+                </div>
+
+            <!-- Embadding Audio & Video -->
+
+                    <h2>- Embadding Audio & Video !</h2>
+
+                    <audio controls>
+                        <source src="./audio/ha.mp3" type="audio/mpeg">
+                    </audio>
+
+                    <video controls loop height="250" width="465">
+                        <source src="./videos/sky.mp4" type="video/mp4">
+                    </video>
+
+                    <audio controls>
+                        <source src="./audio/ha-ha.mp3" type="audio/mpeg">
+                    </audio>
+
+                <!-- From YouTube -->
+
+                    <div>
+                        <h2>- My Favourite Song Gallery !</h2>
+
+                        <iframe width="467" height="250" src="https://www.youtube.com/embed/1wqOkSHVCn8?si=ooc4YR1WtKEQbLxJ&amp;start=56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe width="467" height="250" src="https://www.youtube.com/embed/GJ3C_aXKmvw?si=h_3bh5EuXiPfXDzI&amp;start=56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe width="467" height="250" src="https://www.youtube.com/embed/sNQyFU4w3H4?si=JBop3-YqqCfN4odL&amp;start=56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe width="467" height="250" src="https://www.youtube.com/embed/8pgvTBikV9U?si=SP1hHZ6kKgY915IA&amp;start=56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <iframe width="467" height="250" src="https://www.youtube.com/embed/JFNUVJtlQDU?si=ype8FAwVZ-fLoBRV&amp;start=56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    
+                    </div>
+
+
+            <!-- Basic of HTML Table -->
+
+            <h2>HTML Table</h2>
+
+                    <table border="3">
+                        <tr>
+                            <th>Colume 1</th>
+                            <th>Colume 2</th>
+                            <th>Colume 3</th>
+                        </tr>
+                        <tr>
+                            <td>Row 1</td>
+                            <td>Row 1</td>
+                            <td>Row 1</td>
+                        </tr>
+                        <tr>
+                            <td>Row 2</td>
+                            <td>Row 2</td>
+                            <td>Row 2</td>
+                        </tr>
+                        <tr>
+                            <td>Row 3</td>
+                            <td>Row 3</td>
+                            <td>Row 3</td>
+                        </tr>
+                    </table>
+                    <br>
+
+                <!-- Practicle -->
+
+                    <table border="2">
+
+                        <tr>
+                            <th>Country</th>
+                            <th>Company</th>
+                            <th>Contact</th>
+                        </tr>
+
+                        <tr>
+                            <td>Bangladesh</td>
+                            <td>IT Institute, Dhaka</td>
+                            <td>abcd@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>Palestine</td>
+                            <td>IT Institute, Palestine</td>
+                            <td>abcd@gmail.com</td>
+                        </tr>                   
+                        <tr>
+                            <td>IRAN</td>
+                            <td>IT Institute, IRAN</td>
+                            <td>abcd@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>US</td>
+                            <td>IT Institute, Washington</td>
+                            <td>abcd@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>UK</td>
+                            <td>IT Institute, US</td>
+                            <td>abcd@gmail.com</td>
+                        </tr>
+                        
+                    </table>
+
+                    <style>
+                        table{
+                            width: 100%;
+                            border-collapse: collapse;
+                        }
+                        th, td{
+                            border: 1px solid #ad8181dd;
+                            text-align: center;
+                            padding: 10px;
+                        }
+                        tr:nth-child(even){
+                            color: rgb(29, 25, 34);
+                            background-color: palegoldenrod;
+                        }
+                        tr:nth-child(odd){
+                            color: rgb(17, 17, 19);
+                            background-color: rgb(175, 166, 115);
+                        }
+                    </style>
+
+
+                <!-- Using Rowspan and Colspan -->
+
+                    <h2>- Using Rowspan and Colspan</h2>
+
+                    <table border="3">
+                        <tr>
+                            <th rowspan="2">Header 1</th>
+                            <th colspan="2">Header 2</th>
+                        </tr>
+                        <tr>
+                            <th>Sub Header 1</th>
+                            <th>Sub Header 2</th>
+                        </tr>
+                        <tr>
+                            <td>Data 1</td>
+                            <td colspan="2" style="background-color: rgb(208, 218, 127); color:rgb(39, 25, 25)">Data 2 takes 2 columns</td>
+                        </tr>
+                        <tr>
+                            <td>Data 3</td>
+                            <td>Data 4</td>
+                            <td>Data 5</td>
+                        </tr>
+                    </table>
+
+<br>
+                    <h2>Responsive Salary Sheet -</h2>
+                    <a href="/pages/sales.html"><h3 style="color: crimson;">Click Me</h3></a>
+
+                    <h2>Sign Up Form</h2>
+                    <a href="/pages/log-in-form.html"><h3 style="color: brown;">Click Me</h3></a>
+
+                    <h2>Semantic HTML elements</h2>
+                    <a href="/pages/semantic2.html"><h3 style="color: rgb(103, 41, 122);">Click Me</h3></a>
+
+                    <h2>Understanding Metadata to html</h2>
+                    <a href="/pages/metadata.html"><h3 style="color: rgb(48, 72, 139);">Click Me</h3></a>
+
+                    <h2>Basic SEO practices for HTML with Hierarchy</h2>
+                    <a href="/pages/basic-seo.html"><h3 style="color: rgb(44, 110, 91);">Click Me</h3></a>
+
+                    <h2>Practices for Writing HTML (Validation & Troubleshoot)</h2>
+                    <a href="/pages/writing.html"><h3 style="color: rgb(163, 94, 47);">Click Me</h3></a>
+
+                    <h2>My Portfolio Website</h2>
+                    <a href="/pages/portfolio.html"><h3 style="color: rgb(66, 155, 30);">Click Me</h3></a>
+
+                    <h2>New Features in HTML</h2>
+                    <a href="/pages/new-features.html"><h3 style="color: rgb(34, 76, 83);">Click Me</h3></a>
+
+
+ 
+
+
+
+
+
+</body>
+</html>

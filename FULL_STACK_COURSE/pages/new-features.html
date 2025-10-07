@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Features in HTML</title>
+
+</head>
+<body>
+
+    <h1>New Features in HTML:</h1>
+
+        <!-- Step 01: Figure and figcaption -->
+
+    <Figure>
+        <img width="400" height="500" src="https://images.unsplash.com/photo-1743767588158-72174d1898a9?q=80&w=1568&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Body Parts">
+        <figcaption>01: A image of man body parts.</figcaption>
+    </Figure>
+
+    <!-- Step 02: Time Elements -->
+
+    <p>Our next even is on <time datetime="2025-12-06">December 06, 2025</time></p>
+
+    <!-- Step 03: Mark Element -->
+
+    <p>The important note here is to <mark> follow safety guidelines</mark> when operating machinery</p>
+
+    <!-- Step 04:  Canvas Elements (JavaScript) -->
+
+    <canvas id="myCanvas" width="400" height="300" style="border: 1px solid black;"></canvas>
+    
+    <script>
+
+        const canvas = document.getElementById("myCanvas");
+        const ctx =canvas.getContext("2d");
+
+        // Draw a rectangle: -
+
+        ctx.fillStyle ="blue";
+        ctx.fillRect(50, 50, 100, 50)
+
+        // Draw a circle: -
+
+        ctx.beginPath();
+        ctx.arc(200, 100, 40, 0, Math.PI * 2, false);
+        ctx.fillStyle = "red";
+        ctx.fill();
+
+    </script>
+    
+</body>
+</html>
